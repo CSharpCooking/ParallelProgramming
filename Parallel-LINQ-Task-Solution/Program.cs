@@ -19,7 +19,7 @@ namespace Parallel_LINQ_Task_Solution
 
             if (!File.Exists(wordLookupFile)) // Contains about 150000 words
             {
-                new WebClient().DownloadFile("https://csharpcooking.github.io/data/allwords.txt", wordLookupFile);
+                new WebClient().DownloadFile("https://github.com/CSharpCooking/CSharpCooking.github.io/releases/download/materials/allwords.txt", wordLookupFile);
             }
 
             var words = File.ReadAllLines(wordLookupFile);
